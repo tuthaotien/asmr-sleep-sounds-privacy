@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ASMR Sleep Sounds Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for ASMR Sleep Sounds." />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #07111f;
+      --panel: rgba(14, 28, 45, 0.78);
+      --panel-strong: rgba(18, 37, 58, 0.92);
+      --line: rgba(151, 205, 255, 0.25);
+      --line-strong: rgba(118, 235, 218, 0.48);
+      --text: #eef7ff;
+      --muted: #a9b9c9;
+      --accent: #66eadb;
+      --accent-2: #91c9ff;
+      --shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 18% 12%, rgba(102, 234, 219, 0.18), transparent 28rem),
+        radial-gradient(circle at 88% 4%, rgba(145, 201, 255, 0.16), transparent 24rem),
+        linear-gradient(180deg, #091729 0%, var(--bg) 48%, #050912 100%);
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .wrap {
+      width: min(980px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 32px 0 56px;
+    }
+
+    .hero,
+    .policy-card {
+      border: 1px solid var(--line);
+      background: linear-gradient(145deg, rgba(19, 41, 63, 0.86), rgba(9, 17, 30, 0.9));
+      box-shadow: var(--shadow), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(18px);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 22px;
+      align-items: center;
+      padding: 24px;
+      border-radius: 28px;
+    }
+
+    .app-icon {
+      width: 92px;
+      height: 92px;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(255, 255, 255, 0.08);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.28);
+      flex: 0 0 auto;
+    }
+
+    .app-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 4rem);
+      line-height: 1.02;
+      letter-spacing: 0;
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .intro {
+      max-width: 760px;
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .meta-row,
+    .language-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-top: 18px;
+    }
+
+    .pill,
+    .lang-button {
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 8px 12px;
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+
+    .lang-button {
+      cursor: pointer;
+      transition: border-color 180ms ease, background 180ms ease, transform 180ms ease;
+    }
+
+    .lang-button:hover {
+      transform: translateY(-1px);
+      border-color: var(--line-strong);
+    }
+
+    .lang-button.active {
+      background: linear-gradient(135deg, rgba(102, 234, 219, 0.24), rgba(145, 201, 255, 0.18));
+      border-color: var(--line-strong);
+      color: #ffffff;
+    }
+
+    .policy-card {
+      margin-top: 18px;
+      padding: 28px;
+      border-radius: 24px;
+    }
+
+    .language-note {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    section {
+      padding: 18px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    section:first-of-type {
+      border-top: 0;
+      padding-top: 0;
+    }
+
+    h2 {
+      margin: 0 0 8px;
+      font-size: clamp(1.25rem, 2vw, 1.55rem);
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 1.25rem;
+      color: var(--muted);
+    }
+
+    li {
+      margin: 6px 0;
+    }
+
+    .footer {
+      margin-top: 18px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 640px) {
+      .wrap {
+        width: min(100% - 20px, 980px);
+        padding-top: 18px;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 20px;
+      }
+
+      .app-icon {
+        width: 78px;
+        height: 78px;
+        border-radius: 20px;
+      }
+
+      .policy-card {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="app-icon" aria-hidden="true">
+        <img src="./icon.png" alt="" onerror="this.parentElement.style.display='none'" />
+      </div>
+      <div>
+        <p class="eyebrow" id="eyebrow">Privacy Policy</p>
+        <h1 id="appTitle">ASMR Sleep Sounds</h1>
+        <p class="intro" id="intro"></p>
+        <div class="meta-row">
+          <span class="pill" id="updated"></span>
+          <span class="pill" id="age"></span>
+          <span class="pill" id="offline"></span>
+        </div>
+      </div>
+    </header>
+
+    <nav class="language-row" aria-label="Language">
+      <button class="lang-button active" type="button" data-lang="en">English</button>
+      <button class="lang-button" type="button" data-lang="ja">日本語</button>
+      <button class="lang-button" type="button" data-lang="ko">한국어</button>
+      <button class="lang-button" type="button" data-lang="fr">Français</button>
+      <button class="lang-button" type="button" data-lang="de">Deutsch</button>
+      <button class="lang-button" type="button" data-lang="es">Español</button>
+      <button class="lang-button" type="button" data-lang="vi">Tiếng Việt</button>
+    </nav>
+
+    <article class="policy-card">
+      <p class="language-note" id="languageNote"></p>
+      <div id="policyContent"></div>
+    </article>
+
+    <p class="footer">Contact: <a href="mailto:tuthaotien@gmail.com">tuthaotien@gmail.com</a></p>
+  </main>
+
+  <script>
+    const contactEmail = '<a href="mailto:tuthaotien@gmail.com">tuthaotien@gmail.com</a>';
+    const admobLinks = '<ul><li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li><li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob data practices</a></li><li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener">Google My Ad Center</a></li></ul>';
+
+    const translations = {
+      en: {
+        eyebrow: 'Privacy Policy',
+        intro: 'This policy explains how ASMR Sleep Sounds handles information when you use the app for relaxing offline sound playback and optional rewarded ads.',
+        updated: 'Last updated: May 18, 2026',
+        age: 'Intended for ages 16+',
+        offline: 'Core sound playback works offline',
+        languageNote: 'English is the primary version. Translations are provided for convenience.',
+        sections: [
+          ['Overview', '<p>ASMR Sleep Sounds is a relaxation and sleep sound app. The app does not require an account, login, profile, cloud sync, or direct collection of your name, email address, phone number, contacts, photos, microphone audio, or precise GPS location by the developer.</p><p>The developer is responsible for this app and its local app settings. Google may act separately for advertising services such as Google AdMob, according to Google policies.</p>'],
+          ['Information Stored On Your Device', '<p>The app stores basic preferences locally on your device so it can remember your experience between sessions.</p><ul><li>Selected tracks, volume levels, playback states, loop or random settings, and sleep timer preferences.</li><li>Free Pass timing, unlocked premium tracks, and related ad reward status.</li><li>App settings needed to keep the sound mixer working as expected.</li></ul><p>This local data is normally removed when you clear the app data or uninstall the app.</p>'],
+          ['Advertising And Rewarded Ads', '<p>The app uses Google AdMob to show optional rewarded ads. Rewarded ads may be used to unlock a premium track or extend full access after the free period. The app is designed without banner ads or automatic interstitial ads, so ads should appear only when you choose an ad-based unlock.</p><p>When an ad is requested, loaded, or shown, Google and its advertising partners may process information such as device identifiers, IP address, approximate location inferred from IP, ad interactions, crash data, and diagnostics according to their own policies.</p>'],
+          ['How Information Is Used', '<ul><li>To play and mix ASMR, melodies, and water sounds.</li><li>To remember your local preferences and unlocked content.</li><li>To operate optional rewarded ads and confirm rewards.</li><li>To maintain app reliability, prevent abuse, and improve the user experience.</li></ul>'],
+          ['Age Audience', '<p>ASMR Sleep Sounds is intended for users aged 16 and older. The app is not directed to children under 16. If you believe a child has provided personal information related to this app, please contact us so we can review and take appropriate action.</p>'],
+          ['Regional Privacy Rights', '<p>If you are in the European Economic Area, United Kingdom, Switzerland, Korea, Japan, or another region with privacy rights, you may have rights to request access, correction, deletion, restriction, portability, or objection regarding personal information, depending on applicable law.</p><p>Because the app does not require an account and stores most app preferences locally, many choices can be handled directly by clearing app data or uninstalling the app. For advertising data handled by Google AdMob, please use Google privacy controls or contact Google as described in their policies.</p><p>Where required by law, advertising consent choices may be shown before personalized ads are used. You can also contact us at ' + contactEmail + ' for privacy requests related to this app.</p>'],
+          ['International Transfers', '<p>Google AdMob and related advertising partners may process advertising information on servers located outside your country or region. These transfers are handled by Google and its partners according to their own privacy and data transfer practices.</p>'],
+          ['Your Choices', '<ul><li>You can use the app without creating an account.</li><li>You can choose not to watch rewarded ads, although some content or access may remain locked.</li><li>You can reset or limit advertising personalization in your device or Google settings where available.</li><li>You can delete local app data by clearing app storage or uninstalling the app.</li></ul>'],
+          ['Third-Party Services', '<p>The app may use Google services, including Google AdMob. Their data practices are described here:</p>' + admobLinks],
+          ['Contact And Updates', '<p>For privacy questions, contact us at ' + contactEmail + '.</p><p>This policy may be updated if the app, advertising setup, features, or legal requirements change. The updated date above will be changed when we publish a new version.</p>']
+        ]
+      },
+      ja: {
+        eyebrow: 'プライバシーポリシー',
+        intro: 'ASMR Sleep Sounds におけるオフライン音声再生と任意のリワード広告に関連する情報の取り扱いを説明します。',
+        updated: '最終更新日: 2026年5月18日',
+        age: '対象年齢: 16歳以上',
+        offline: '基本の音声再生はオフラインで利用できます',
+        languageNote: '英語版が正式な本文です。翻訳は利便性のために提供されています。',
+        sections: [
+          ['概要', '<p>ASMR Sleep Sounds はリラックスと睡眠向けのサウンドアプリです。開発者は、アカウント、ログイン、プロフィール、クラウド同期を必須にせず、氏名、メールアドレス、電話番号、連絡先、写真、マイク音声、正確な GPS 位置情報を直接収集しません。</p><p>開発者は本アプリとローカル設定について責任を負います。Google AdMob などの広告サービスについては、Google が各ポリシーに基づき別途対応する場合があります。</p>'],
+          ['端末に保存される情報', '<p>アプリは利用体験を記憶するため、基本的な設定を端末内に保存します。</p><ul><li>選択したトラック、音量、再生状態、ループまたはランダム設定、スリープタイマー設定。</li><li>Free Pass の期限、解除済みプレミアムトラック、広告報酬の状態。</li><li>サウンドミキサーを正しく動作させるために必要な設定。</li></ul><p>通常、これらのローカルデータはアプリデータの削除またはアンインストールで削除されます。</p>'],
+          ['広告とリワード広告', '<p>本アプリは Google AdMob を利用して任意のリワード広告を表示します。リワード広告は、プレミアムトラックの解除や無料期間後のフルアクセス延長に使用される場合があります。バナー広告や自動インタースティシャル広告は設計上使用せず、広告はユーザーが広告による解除を選んだ場合に表示されます。</p><p>広告のリクエスト、読み込み、表示時に、Google と広告パートナーは端末識別子、IP アドレス、IP から推定されるおおよその位置情報、広告操作、クラッシュ情報、診断情報などを各社ポリシーに従って処理する場合があります。</p>'],
+          ['利用目的', '<ul><li>ASMR、メロディ、水音の再生とミックス。</li><li>ローカル設定と解除済みコンテンツの記憶。</li><li>任意のリワード広告の提供と報酬確認。</li><li>アプリの安定性維持、不正防止、体験改善。</li></ul>'],
+          ['対象年齢', '<p>ASMR Sleep Sounds は16歳以上のユーザーを対象としています。16歳未満の子どもを対象としていません。子どもが本アプリに関連して個人情報を提供したと思われる場合は、確認と対応のためお問い合わせください。</p>'],
+          ['地域ごとのプライバシー権', '<p>欧州経済領域、英国、スイス、韓国、日本、またはプライバシー権が認められる地域にお住まいの場合、適用法に応じて、個人情報へのアクセス、訂正、削除、処理制限、データポータビリティ、異議申し立てを求める権利を有する場合があります。</p><p>本アプリはアカウントを必要とせず、多くの設定を端末内に保存するため、アプリデータ削除またはアンインストールで多くの選択を直接行えます。Google AdMob が処理する広告データについては、Google のプライバシー設定または各ポリシーに記載された方法をご利用ください。</p><p>法律で必要とされる場合、パーソナライズ広告の利用前に同意選択が表示されることがあります。本アプリに関するプライバシー請求は ' + contactEmail + ' までご連絡ください。</p>'],
+          ['国際的なデータ移転', '<p>Google AdMob および関連する広告パートナーは、お住まいの国または地域外にあるサーバーで広告関連情報を処理する場合があります。これらの移転は Google とそのパートナーのプライバシーおよびデータ移転の取り扱いに従って行われます。</p>'],
+          ['ユーザーの選択', '<ul><li>アカウントを作成せずに利用できます。</li><li>リワード広告を視聴しないこともできますが、一部コンテンツやアクセスはロックされたままになる場合があります。</li><li>端末または Google の設定で広告のパーソナライズをリセットまたは制限できる場合があります。</li><li>アプリストレージの削除またはアンインストールでローカルデータを削除できます。</li></ul>'],
+          ['第三者サービス', '<p>本アプリは Google AdMob を含む Google サービスを利用する場合があります。データの取り扱いは以下をご確認ください。</p>' + admobLinks],
+          ['連絡先と更新', '<p>プライバシーに関する質問は ' + contactEmail + ' までご連絡ください。</p><p>アプリ、広告設定、機能、法的要件が変更された場合、このポリシーは更新されることがあります。新しい版を公開する際は上記の更新日を変更します。</p>']
+        ]
+      },
+      ko: {
+        eyebrow: '개인정보 처리방침',
+        intro: 'ASMR Sleep Sounds가 오프라인 사운드 재생 및 선택형 리워드 광고와 관련해 정보를 처리하는 방식을 설명합니다.',
+        updated: '최종 업데이트: 2026년 5월 18일',
+        age: '대상 연령: 만 16세 이상',
+        offline: '기본 사운드 재생은 오프라인으로 작동합니다',
+        languageNote: '영어 버전이 기본 문서입니다. 번역은 편의를 위해 제공됩니다.',
+        sections: [
+          ['개요', '<p>ASMR Sleep Sounds는 휴식과 수면을 위한 사운드 앱입니다. 개발자는 계정, 로그인, 프로필, 클라우드 동기화를 요구하지 않으며 이름, 이메일 주소, 전화번호, 연락처, 사진, 마이크 오디오 또는 정확한 GPS 위치를 직접 수집하지 않습니다.</p><p>개발자는 이 앱과 로컬 앱 설정에 대해 책임을 집니다. Google AdMob과 같은 광고 서비스의 경우 Google이 자체 정책에 따라 별도로 처리할 수 있습니다.</p>'],
+          ['기기에 저장되는 정보', '<p>앱은 사용 경험을 기억하기 위해 기본 설정을 기기에 로컬로 저장합니다.</p><ul><li>선택한 트랙, 볼륨, 재생 상태, 반복 또는 랜덤 설정, 수면 타이머 설정.</li><li>Free Pass 기간, 잠금 해제된 프리미엄 트랙, 광고 보상 상태.</li><li>사운드 믹서가 정상적으로 작동하기 위한 앱 설정.</li></ul><p>이 로컬 데이터는 일반적으로 앱 데이터를 지우거나 앱을 제거하면 삭제됩니다.</p>'],
+          ['광고 및 리워드 광고', '<p>앱은 Google AdMob을 사용해 선택형 리워드 광고를 표시합니다. 리워드 광고는 프리미엄 트랙 잠금 해제 또는 무료 기간 후 전체 접근 연장에 사용될 수 있습니다. 앱은 배너 광고나 자동 전면 광고 없이 설계되어 있으며, 광고는 사용자가 광고 기반 잠금 해제를 선택할 때 표시됩니다.</p><p>광고가 요청, 로드 또는 표시될 때 Google 및 광고 파트너는 자체 정책에 따라 기기 식별자, IP 주소, IP로 추정되는 대략적 위치, 광고 상호작용, 충돌 데이터 및 진단 정보를 처리할 수 있습니다.</p>'],
+          ['정보 사용 목적', '<ul><li>ASMR, 멜로디, 물소리 재생 및 믹싱.</li><li>로컬 설정과 잠금 해제된 콘텐츠 기억.</li><li>선택형 리워드 광고 운영 및 보상 확인.</li><li>앱 안정성 유지, 남용 방지, 사용자 경험 개선.</li></ul>'],
+          ['대상 연령', '<p>ASMR Sleep Sounds는 만 16세 이상 사용자를 대상으로 합니다. 만 16세 미만 아동을 대상으로 하지 않습니다. 아동이 이 앱과 관련하여 개인 정보를 제공했다고 생각되면 검토 및 조치를 위해 연락해 주세요.</p>'],
+          ['지역별 개인정보 권리', '<p>유럽경제지역, 영국, 스위스, 한국, 일본 또는 개인정보 권리가 인정되는 기타 지역에 거주하는 경우, 적용 법률에 따라 개인정보에 대한 열람, 정정, 삭제, 처리 제한, 이동, 반대 요청 권리가 있을 수 있습니다.</p><p>이 앱은 계정이 필요 없고 대부분의 앱 설정을 기기에 로컬로 저장하므로 앱 데이터 삭제 또는 앱 제거를 통해 많은 선택을 직접 처리할 수 있습니다. Google AdMob이 처리하는 광고 데이터는 Google 개인정보 설정 또는 Google 정책에 설명된 방법을 이용해 주세요.</p><p>법에서 요구되는 경우 개인 맞춤 광고 사용 전에 동의 선택이 표시될 수 있습니다. 이 앱과 관련된 개인정보 요청은 ' + contactEmail + ' 로 연락해 주세요.</p>'],
+          ['국제 데이터 이전', '<p>Google AdMob 및 관련 광고 파트너는 사용자의 국가 또는 지역 밖에 있는 서버에서 광고 정보를 처리할 수 있습니다. 이러한 이전은 Google과 파트너의 개인정보 및 데이터 이전 관행에 따라 처리됩니다.</p>'],
+          ['사용자 선택권', '<ul><li>계정 없이 앱을 사용할 수 있습니다.</li><li>리워드 광고를 보지 않을 수 있지만 일부 콘텐츠나 접근은 잠긴 상태로 남을 수 있습니다.</li><li>가능한 경우 기기 또는 Google 설정에서 광고 개인 최적화를 재설정하거나 제한할 수 있습니다.</li><li>앱 저장소를 지우거나 앱을 제거해 로컬 데이터를 삭제할 수 있습니다.</li></ul>'],
+          ['제3자 서비스', '<p>앱은 Google AdMob을 포함한 Google 서비스를 사용할 수 있습니다. 관련 데이터 처리 방식은 아래에서 확인할 수 있습니다.</p>' + admobLinks],
+          ['문의 및 업데이트', '<p>개인정보 관련 문의는 ' + contactEmail + ' 로 연락해 주세요.</p><p>앱, 광고 설정, 기능 또는 법적 요구사항이 변경되면 이 정책이 업데이트될 수 있습니다. 새 버전이 게시되면 위 업데이트 날짜도 변경됩니다.</p>']
+        ]
+      },
+      fr: {
+        eyebrow: 'Politique de Confidentialité',
+        intro: 'Cette politique explique comment ASMR Sleep Sounds traite les informations liées à la lecture audio hors ligne et aux publicités avec récompense facultatives.',
+        updated: 'Dernière mise à jour: 18 mai 2026',
+        age: 'Destiné aux 16 ans et plus',
+        offline: 'La lecture sonore principale fonctionne hors ligne',
+        languageNote: 'La version anglaise est la version principale. Les traductions sont fournies pour votre confort.',
+        sections: [
+          ['Aperçu', '<p>ASMR Sleep Sounds est une application de sons pour la relaxation et le sommeil. L’application ne nécessite pas de compte, de connexion, de profil ou de synchronisation cloud. Le développeur ne collecte pas directement votre nom, adresse e-mail, numéro de téléphone, contacts, photos, audio du microphone ou position GPS précise.</p><p>Le développeur est responsable de cette application et de ses paramètres locaux. Google peut agir séparément pour les services publicitaires comme Google AdMob, conformément aux politiques de Google.</p>'],
+          ['Informations stockées sur votre appareil', '<p>L’application stocke localement des préférences de base afin de conserver votre expérience entre les sessions.</p><ul><li>Pistes choisies, volumes, états de lecture, paramètres de boucle ou aléatoire et préférences de minuterie de sommeil.</li><li>Durée du Free Pass, pistes premium déverrouillées et état des récompenses publicitaires.</li><li>Paramètres nécessaires au bon fonctionnement du mixeur sonore.</li></ul><p>Ces données locales sont normalement supprimées lorsque vous effacez les données de l’application ou désinstallez l’application.</p>'],
+          ['Publicité et publicités avec récompense', '<p>L’application utilise Google AdMob pour afficher des publicités avec récompense facultatives. Ces publicités peuvent servir à déverrouiller une piste premium ou à prolonger l’accès complet après la période gratuite. L’application est conçue sans bannières ni publicités interstitielles automatiques. Les publicités ne devraient donc apparaître que lorsque vous choisissez un déverrouillage par publicité.</p><p>Lorsqu’une publicité est demandée, chargée ou affichée, Google et ses partenaires publicitaires peuvent traiter des informations comme les identifiants de l’appareil, l’adresse IP, la position approximative déduite de l’IP, les interactions publicitaires, les données de plantage et les diagnostics selon leurs propres politiques.</p>'],
+          ['Utilisation des informations', '<ul><li>Lire et mixer les sons ASMR, mélodies et eau.</li><li>Mémoriser vos préférences locales et contenus déverrouillés.</li><li>Faire fonctionner les publicités avec récompense facultatives et confirmer les récompenses.</li><li>Maintenir la fiabilité de l’application, prévenir les abus et améliorer l’expérience utilisateur.</li></ul>'],
+          ['Âge visé', '<p>ASMR Sleep Sounds est destiné aux utilisateurs âgés de 16 ans et plus. L’application ne s’adresse pas aux enfants de moins de 16 ans. Si vous pensez qu’un enfant a fourni des informations personnelles liées à cette application, veuillez nous contacter afin que nous puissions examiner la situation et agir de manière appropriée.</p>'],
+          ['Droits régionaux en matière de confidentialité', '<p>Si vous vous trouvez dans l’Espace économique européen, au Royaume-Uni, en Suisse, en Corée, au Japon ou dans une autre région accordant des droits en matière de confidentialité, vous pouvez disposer, selon la loi applicable, de droits d’accès, de rectification, de suppression, de limitation, de portabilité ou d’opposition concernant vos informations personnelles.</p><p>Comme l’application ne nécessite pas de compte et stocke la plupart des préférences localement, de nombreux choix peuvent être effectués directement en effaçant les données de l’application ou en la désinstallant. Pour les données publicitaires traitées par Google AdMob, veuillez utiliser les contrôles de confidentialité de Google ou contacter Google comme indiqué dans ses politiques.</p><p>Lorsque la loi l’exige, des choix de consentement publicitaire peuvent être affichés avant l’utilisation de publicités personnalisées. Vous pouvez aussi nous contacter à ' + contactEmail + ' pour les demandes liées à cette application.</p>'],
+          ['Transferts internationaux', '<p>Google AdMob et les partenaires publicitaires associés peuvent traiter les informations publicitaires sur des serveurs situés en dehors de votre pays ou région. Ces transferts sont gérés par Google et ses partenaires selon leurs propres pratiques de confidentialité et de transfert de données.</p>'],
+          ['Vos choix', '<ul><li>Vous pouvez utiliser l’application sans créer de compte.</li><li>Vous pouvez choisir de ne pas regarder de publicités avec récompense, mais certains contenus ou accès peuvent rester verrouillés.</li><li>Vous pouvez réinitialiser ou limiter la personnalisation publicitaire dans les paramètres de votre appareil ou de Google lorsque cette option est disponible.</li><li>Vous pouvez supprimer les données locales en effaçant le stockage de l’application ou en la désinstallant.</li></ul>'],
+          ['Services tiers', '<p>L’application peut utiliser des services Google, notamment Google AdMob. Leurs pratiques de données sont décrites ici:</p>' + admobLinks],
+          ['Contact et mises à jour', '<p>Pour toute question concernant la confidentialité, contactez-nous à ' + contactEmail + '.</p><p>Cette politique peut être mise à jour si l’application, la configuration publicitaire, les fonctionnalités ou les exigences légales changent. La date ci-dessus sera modifiée lors de la publication d’une nouvelle version.</p>']
+        ]
+      },
+      de: {
+        eyebrow: 'Datenschutzerklärung',
+        intro: 'Diese Erklärung beschreibt, wie ASMR Sleep Sounds Informationen im Zusammenhang mit Offline-Audiowiedergabe und optionalen belohnten Anzeigen verarbeitet.',
+        updated: 'Zuletzt aktualisiert: 18. Mai 2026',
+        age: 'Für Nutzer ab 16 Jahren',
+        offline: 'Die grundlegende Audiowiedergabe funktioniert offline',
+        languageNote: 'Die englische Version ist die maßgebliche Version. Übersetzungen dienen nur der besseren Verständlichkeit.',
+        sections: [
+          ['Überblick', '<p>ASMR Sleep Sounds ist eine App für Entspannungs- und Schlafgeräusche. Die App erfordert kein Konto, keine Anmeldung, kein Profil und keine Cloud-Synchronisierung. Der Entwickler erhebt nicht direkt Ihren Namen, Ihre E-Mail-Adresse, Telefonnummer, Kontakte, Fotos, Mikrofonaufnahmen oder genaue GPS-Position.</p><p>Der Entwickler ist für diese App und ihre lokalen App-Einstellungen verantwortlich. Google kann für Werbedienste wie Google AdMob gemäß den Google-Richtlinien separat handeln.</p>'],
+          ['Auf Ihrem Gerät gespeicherte Informationen', '<p>Die App speichert grundlegende Einstellungen lokal auf Ihrem Gerät, damit Ihre Nutzung zwischen Sitzungen erhalten bleibt.</p><ul><li>Ausgewählte Tracks, Lautstärken, Wiedergabestatus, Loop- oder Zufallseinstellungen und Sleep-Timer-Einstellungen.</li><li>Free-Pass-Zeitraum, freigeschaltete Premium-Tracks und Status von Werbeprämien.</li><li>App-Einstellungen, die für den ordnungsgemäßen Betrieb des Sound-Mixers erforderlich sind.</li></ul><p>Diese lokalen Daten werden normalerweise gelöscht, wenn Sie die App-Daten löschen oder die App deinstallieren.</p>'],
+          ['Werbung und belohnte Anzeigen', '<p>Die App verwendet Google AdMob, um optionale belohnte Anzeigen anzuzeigen. Belohnte Anzeigen können verwendet werden, um einen Premium-Track freizuschalten oder den vollständigen Zugriff nach dem kostenlosen Zeitraum zu verlängern. Die App ist ohne Banneranzeigen und ohne automatische Interstitial-Anzeigen gestaltet, sodass Anzeigen nur erscheinen sollten, wenn Sie eine werbebasierte Freischaltung wählen.</p><p>Wenn eine Anzeige angefordert, geladen oder angezeigt wird, können Google und seine Werbepartner gemäß ihren eigenen Richtlinien Informationen wie Gerätekennungen, IP-Adresse, aus der IP abgeleiteten ungefähren Standort, Anzeigeninteraktionen, Absturzdaten und Diagnosedaten verarbeiten.</p>'],
+          ['Verwendung der Informationen', '<ul><li>Wiedergabe und Mischung von ASMR-, Melodie- und Wassergeräuschen.</li><li>Speicherung lokaler Einstellungen und freigeschalteter Inhalte.</li><li>Betrieb optionaler belohnter Anzeigen und Bestätigung von Prämien.</li><li>Aufrechterhaltung der Zuverlässigkeit der App, Missbrauchsprävention und Verbesserung der Nutzererfahrung.</li></ul>'],
+          ['Zielalter', '<p>ASMR Sleep Sounds richtet sich an Nutzer ab 16 Jahren. Die App richtet sich nicht an Kinder unter 16 Jahren. Wenn Sie glauben, dass ein Kind personenbezogene Informationen im Zusammenhang mit dieser App bereitgestellt hat, kontaktieren Sie uns bitte, damit wir dies prüfen und angemessen handeln können.</p>'],
+          ['Regionale Datenschutzrechte', '<p>Wenn Sie sich im Europäischen Wirtschaftsraum, im Vereinigten Königreich, in der Schweiz, in Korea, in Japan oder in einer anderen Region mit Datenschutzrechten befinden, können Sie je nach anwendbarem Recht Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit oder Widerspruch in Bezug auf personenbezogene Informationen haben.</p><p>Da die App kein Konto erfordert und die meisten Einstellungen lokal speichert, können viele Entscheidungen direkt durch Löschen der App-Daten oder Deinstallation der App umgesetzt werden. Für Werbedaten, die von Google AdMob verarbeitet werden, verwenden Sie bitte die Google-Datenschutzeinstellungen oder kontaktieren Sie Google wie in den Google-Richtlinien beschrieben.</p><p>Wo gesetzlich erforderlich, können Einwilligungsoptionen für Werbung angezeigt werden, bevor personalisierte Anzeigen verwendet werden. Sie können uns für Datenschutzanfragen zu dieser App auch unter ' + contactEmail + ' kontaktieren.</p>'],
+          ['Internationale Übermittlungen', '<p>Google AdMob und zugehörige Werbepartner können Werbeinformationen auf Servern außerhalb Ihres Landes oder Ihrer Region verarbeiten. Diese Übermittlungen werden von Google und seinen Partnern gemäß deren eigenen Datenschutz- und Datenübermittlungspraktiken gehandhabt.</p>'],
+          ['Ihre Wahlmöglichkeiten', '<ul><li>Sie können die App ohne Konto verwenden.</li><li>Sie können belohnte Anzeigen nicht ansehen, allerdings können einige Inhalte oder Zugriffe gesperrt bleiben.</li><li>Sie können die personalisierte Werbung in den Geräte- oder Google-Einstellungen zurücksetzen oder einschränken, sofern verfügbar.</li><li>Sie können lokale App-Daten löschen, indem Sie den App-Speicher löschen oder die App deinstallieren.</li></ul>'],
+          ['Dienste von Drittanbietern', '<p>Die App kann Google-Dienste einschließlich Google AdMob verwenden. Die Datenpraktiken sind hier beschrieben:</p>' + admobLinks],
+          ['Kontakt und Aktualisierungen', '<p>Bei Fragen zum Datenschutz kontaktieren Sie uns unter ' + contactEmail + '.</p><p>Diese Erklärung kann aktualisiert werden, wenn sich die App, die Werbekonfiguration, Funktionen oder rechtliche Anforderungen ändern. Das oben genannte Datum wird bei Veröffentlichung einer neuen Version angepasst.</p>']
+        ]
+      },
+      es: {
+        eyebrow: 'Política de Privacidad',
+        intro: 'Esta política explica cómo ASMR Sleep Sounds gestiona la información cuando usas la reproducción de sonidos sin conexión y los anuncios con recompensa opcionales.',
+        updated: 'Última actualización: 18 de mayo de 2026',
+        age: 'Destinada a personas de 16 años o más',
+        offline: 'La reproducción principal funciona sin conexión',
+        languageNote: 'La versión en inglés es la versión principal. Las traducciones se ofrecen por comodidad.',
+        sections: [
+          ['Resumen', '<p>ASMR Sleep Sounds es una app de sonidos para relajación y sueño. La app no requiere cuenta, inicio de sesión, perfil, sincronización en la nube ni recopilación directa por parte del desarrollador de tu nombre, correo electrónico, número de teléfono, contactos, fotos, audio del micrófono o ubicación GPS precisa.</p><p>El desarrollador es responsable de esta app y de sus ajustes locales. Google puede actuar por separado para servicios publicitarios como Google AdMob, de acuerdo con sus propias políticas.</p>'],
+          ['Información almacenada en tu dispositivo', '<p>La app almacena preferencias básicas localmente en tu dispositivo para recordar tu experiencia entre sesiones.</p><ul><li>Pistas seleccionadas, niveles de volumen, estados de reproducción, ajustes de repetición o aleatorio y preferencias del temporizador de sueño.</li><li>Tiempo de Free Pass, pistas premium desbloqueadas y estado de recompensas publicitarias.</li><li>Ajustes necesarios para que el mezclador de sonido funcione correctamente.</li></ul><p>Estos datos locales normalmente se eliminan al borrar los datos de la app o desinstalarla.</p>'],
+          ['Publicidad y anuncios con recompensa', '<p>La app usa Google AdMob para mostrar anuncios con recompensa opcionales. Estos anuncios pueden usarse para desbloquear una pista premium o ampliar el acceso completo después del periodo gratuito. La app está diseñada sin banners ni intersticiales automáticos, por lo que los anuncios deberían aparecer solo cuando elijas un desbloqueo mediante anuncio.</p><p>Cuando un anuncio se solicita, carga o muestra, Google y sus socios publicitarios pueden procesar información como identificadores del dispositivo, dirección IP, ubicación aproximada inferida por IP, interacciones publicitarias, datos de fallos y diagnósticos según sus propias políticas.</p>'],
+          ['Uso de la información', '<ul><li>Reproducir y mezclar sonidos ASMR, melodías y agua.</li><li>Recordar preferencias locales y contenido desbloqueado.</li><li>Operar anuncios con recompensa opcionales y confirmar recompensas.</li><li>Mantener la fiabilidad de la app, prevenir abusos y mejorar la experiencia.</li></ul>'],
+          ['Edad objetivo', '<p>ASMR Sleep Sounds está destinada a usuarios de 16 años o más. La app no está dirigida a menores de 16 años. Si crees que un menor ha proporcionado información personal relacionada con esta app, contáctanos para revisarlo y tomar las medidas adecuadas.</p>'],
+          ['Derechos regionales de privacidad', '<p>Si te encuentras en el Espacio Económico Europeo, Reino Unido, Suiza, Corea, Japón u otra región con derechos de privacidad, puedes tener derecho a solicitar acceso, corrección, eliminación, restricción, portabilidad u oposición respecto a información personal, según la ley aplicable.</p><p>Como la app no requiere cuenta y almacena la mayoría de preferencias localmente, muchas opciones pueden gestionarse directamente borrando los datos de la app o desinstalándola. Para datos publicitarios tratados por Google AdMob, usa los controles de privacidad de Google o contacta con Google como se indica en sus políticas.</p><p>Cuando la ley lo exija, pueden mostrarse opciones de consentimiento antes de usar anuncios personalizados. También puedes contactarnos en ' + contactEmail + ' para solicitudes de privacidad relacionadas con esta app.</p>'],
+          ['Transferencias internacionales', '<p>Google AdMob y sus socios publicitarios pueden procesar información publicitaria en servidores ubicados fuera de tu país o región. Estas transferencias son gestionadas por Google y sus socios según sus propias prácticas de privacidad y transferencia de datos.</p>'],
+          ['Tus opciones', '<ul><li>Puedes usar la app sin crear una cuenta.</li><li>Puedes no ver anuncios con recompensa, aunque algunos contenidos o accesos pueden permanecer bloqueados.</li><li>Puedes restablecer o limitar la personalización de anuncios en los ajustes del dispositivo o de Google cuando esté disponible.</li><li>Puedes eliminar los datos locales borrando el almacenamiento de la app o desinstalándola.</li></ul>'],
+          ['Servicios de terceros', '<p>La app puede usar servicios de Google, incluido Google AdMob. Sus prácticas de datos se describen aquí:</p>' + admobLinks],
+          ['Contacto y actualizaciones', '<p>Para preguntas sobre privacidad, contáctanos en ' + contactEmail + '.</p><p>Esta política puede actualizarse si cambian la app, la configuración publicitaria, las funciones o los requisitos legales. La fecha anterior se cambiará cuando publiquemos una nueva versión.</p>']
+        ]
+      },
+      vi: {
+        eyebrow: 'Chính Sách Quyền Riêng Tư',
+        intro: 'Chính sách này giải thích cách ASMR Sleep Sounds xử lý thông tin khi bạn dùng app để nghe âm thanh offline và xem quảng cáo thưởng tùy chọn.',
+        updated: 'Cập nhật lần cuối: 18 tháng 5, 2026',
+        age: 'Dành cho người dùng từ 16 tuổi trở lên',
+        offline: 'Phần nghe âm thanh chính hoạt động offline',
+        languageNote: 'Bản tiếng Anh là bản chính. Các bản dịch được cung cấp để người dùng dễ đọc hơn.',
+        sections: [
+          ['Tổng quan', '<p>ASMR Sleep Sounds là ứng dụng âm thanh thư giãn và hỗ trợ giấc ngủ. Ứng dụng không yêu cầu tài khoản, đăng nhập, hồ sơ người dùng, đồng bộ cloud, và nhà phát triển không trực tiếp thu thập tên, email, số điện thoại, danh bạ, ảnh, âm thanh micro hoặc vị trí GPS chính xác của bạn.</p><p>Nhà phát triển chịu trách nhiệm với ứng dụng này và các cài đặt cục bộ của ứng dụng. Google có thể xử lý riêng đối với dịch vụ quảng cáo như Google AdMob theo chính sách của Google.</p>'],
+          ['Thông tin lưu trên thiết bị', '<p>Ứng dụng lưu một số tùy chọn cơ bản ngay trên thiết bị để ghi nhớ trải nghiệm của bạn giữa các lần sử dụng.</p><ul><li>Track đã chọn, mức âm lượng, trạng thái phát, cài đặt lặp/ngẫu nhiên và tùy chọn hẹn giờ ngủ.</li><li>Thời hạn Free Pass, track premium đã mở khóa và trạng thái thưởng từ quảng cáo.</li><li>Các cài đặt cần thiết để bộ trộn âm thanh hoạt động đúng.</li></ul><p>Dữ liệu cục bộ này thường sẽ bị xóa khi bạn xóa dữ liệu ứng dụng hoặc gỡ cài đặt ứng dụng.</p>'],
+          ['Quảng cáo và quảng cáo thưởng', '<p>Ứng dụng dùng Google AdMob để hiển thị quảng cáo thưởng tùy chọn. Quảng cáo thưởng có thể được dùng để mở khóa track premium hoặc gia hạn quyền truy cập đầy đủ sau thời gian miễn phí. Ứng dụng được thiết kế không dùng banner ads hoặc quảng cáo xen kẽ tự động, vì vậy quảng cáo chỉ nên xuất hiện khi bạn chủ động chọn mở khóa bằng quảng cáo.</p><p>Khi quảng cáo được yêu cầu, tải hoặc hiển thị, Google và các đối tác quảng cáo có thể xử lý thông tin như mã định danh thiết bị, địa chỉ IP, vị trí xấp xỉ suy ra từ IP, tương tác quảng cáo, dữ liệu lỗi và chẩn đoán theo chính sách riêng của họ.</p>'],
+          ['Mục đích sử dụng thông tin', '<ul><li>Phát và trộn âm thanh ASMR, melodies và water.</li><li>Ghi nhớ tùy chọn cục bộ và nội dung đã mở khóa.</li><li>Vận hành quảng cáo thưởng tùy chọn và xác nhận phần thưởng.</li><li>Duy trì độ ổn định của ứng dụng, chống lạm dụng và cải thiện trải nghiệm người dùng.</li></ul>'],
+          ['Độ tuổi mục tiêu', '<p>ASMR Sleep Sounds dành cho người dùng từ 16 tuổi trở lên. Ứng dụng không hướng tới trẻ em dưới 16 tuổi. Nếu bạn tin rằng trẻ em đã cung cấp thông tin cá nhân liên quan đến ứng dụng này, vui lòng liên hệ để chúng tôi kiểm tra và xử lý phù hợp.</p>'],
+          ['Quyền riêng tư theo khu vực', '<p>Nếu bạn ở Khu vực Kinh tế Châu Âu, Vương quốc Anh, Thụy Sĩ, Hàn Quốc, Nhật Bản hoặc khu vực khác có quyền riêng tư, bạn có thể có quyền yêu cầu truy cập, chỉnh sửa, xóa, hạn chế xử lý, chuyển dữ liệu hoặc phản đối việc xử lý thông tin cá nhân, tùy theo luật áp dụng.</p><p>Vì ứng dụng không yêu cầu tài khoản và phần lớn tùy chọn được lưu cục bộ trên thiết bị, bạn có thể xử lý nhiều lựa chọn bằng cách xóa dữ liệu ứng dụng hoặc gỡ cài đặt ứng dụng. Với dữ liệu quảng cáo do Google AdMob xử lý, vui lòng dùng công cụ quyền riêng tư của Google hoặc liên hệ Google theo chính sách của họ.</p><p>Khi luật yêu cầu, lựa chọn đồng ý quảng cáo có thể được hiển thị trước khi dùng quảng cáo cá nhân hóa. Bạn cũng có thể liên hệ ' + contactEmail + ' cho các yêu cầu quyền riêng tư liên quan đến ứng dụng này.</p>'],
+          ['Chuyển dữ liệu quốc tế', '<p>Google AdMob và các đối tác quảng cáo liên quan có thể xử lý thông tin quảng cáo trên máy chủ đặt ngoài quốc gia hoặc khu vực của bạn. Việc chuyển dữ liệu này được Google và đối tác xử lý theo thực tiễn quyền riêng tư và chuyển dữ liệu của họ.</p>'],
+          ['Lựa chọn của bạn', '<ul><li>Bạn có thể dùng ứng dụng mà không cần tạo tài khoản.</li><li>Bạn có thể không xem quảng cáo thưởng, nhưng một số nội dung hoặc quyền truy cập có thể vẫn bị khóa.</li><li>Bạn có thể đặt lại hoặc giới hạn cá nhân hóa quảng cáo trong cài đặt thiết bị hoặc Google nếu có.</li><li>Bạn có thể xóa dữ liệu cục bộ bằng cách xóa bộ nhớ ứng dụng hoặc gỡ cài đặt ứng dụng.</li></ul>'],
+          ['Dịch vụ bên thứ ba', '<p>Ứng dụng có thể dùng dịch vụ của Google, bao gồm Google AdMob. Cách họ xử lý dữ liệu được mô tả tại đây:</p>' + admobLinks],
+          ['Liên hệ và cập nhật', '<p>Nếu có câu hỏi về quyền riêng tư, vui lòng liên hệ ' + contactEmail + '.</p><p>Chính sách này có thể được cập nhật khi ứng dụng, cấu hình quảng cáo, tính năng hoặc yêu cầu pháp lý thay đổi. Ngày cập nhật phía trên sẽ được thay đổi khi chúng tôi phát hành bản mới.</p>']
+        ]
+      }
+    };
+
+    const buttons = Array.from(document.querySelectorAll('.lang-button'));
+    const content = document.getElementById('policyContent');
+
+    function render(lang) {
+      const text = translations[lang] || translations.en;
+      document.documentElement.lang = lang;
+      document.getElementById('eyebrow').textContent = text.eyebrow;
+      document.getElementById('intro').textContent = text.intro;
+      document.getElementById('updated').textContent = text.updated;
+      document.getElementById('age').textContent = text.age;
+      document.getElementById('offline').textContent = text.offline;
+      document.getElementById('languageNote').textContent = text.languageNote;
+      content.innerHTML = text.sections
+        .map(([title, html]) => `<section><h2>${title}</h2>${html}</section>`)
+        .join('');
+      buttons.forEach((button) => {
+        button.classList.toggle('active', button.dataset.lang === lang);
+      });
+    }
+
+    buttons.forEach((button) => {
+      button.addEventListener('click', () => render(button.dataset.lang));
+    });
+
+    render('en');
+  </script>
+</body>
+</html>
